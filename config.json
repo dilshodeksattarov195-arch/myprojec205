@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymentuecrypt",
+        "uuid": 754195,
+        "checksum": "n4k5od"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
